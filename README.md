@@ -10,7 +10,7 @@ The TollBalance platform is designed to provide comprehensive solutions for mana
 
 - [Antigoni Karanika](https://github.com/antigonikaranika): The architect of the website’s API, Antigoni built a solid and scalable backend for the platform. She also crafted the comprehensive documentation, ensuring the API was both easy to use and well understood.
 
-- [Giannis Dimoulas](https://github.com/MastroGiannis): The database guru, Giannis handled the intricate details of data management, crafting complex queries that powered the API endpoints. His work ensured the platform’s data layer was optimized and highly reliable.
+- [Giannis Dimoulas](https://github.com/GiannisDimoulas): The database guru, Giannis handled the intricate details of data management, crafting complex queries that powered the API endpoints. His work ensured the platform’s data layer was optimized and highly reliable.
 
 - [Enrica-Iliana Maggiori](https://github.com/ilianamaggiori): The creative mastermind behind the frontend, Iliana brought the software to life with a dynamic and intuitive user interface. Her focus was on delivering a seamless user experience, making sure the platform was not only functional but also visually appealing.
 
